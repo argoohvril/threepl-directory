@@ -50,20 +50,20 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Header */}
-      <header className="sticky top-0 z-50 border-b border-border" style={{ backgroundColor: "rgb(9, 35, 50)" }}>
-        <div className="wrapper py-6">
+      <header className="sticky top-0 z-50 border-b border-border" style={{ backgroundColor: "#092332" }}>
+        <div className="wrapper py-5">
           <div className="flex items-center gap-4">
             <Image
               src="/katana-logo.svg"
               alt="Katana"
-              width={40}
-              height={40}
+              width={36}
+              height={36}
               className="rounded-sm"
             />
             <div>
-              <h1 className="headline-sm text-white">3PL Directory</h1>
-              <p className="body-sm" style={{ color: "rgba(255,255,255,0.6)" }}>
-                100 SMB-Focused 3PL Providers in North America
+              <h1 className="title-lg text-white">3PL Directory</h1>
+              <p className="body-sm" style={{ color: "rgba(255,255,255,0.5)" }}>
+                Find the perfect logistics partner for your business
               </p>
             </div>
           </div>

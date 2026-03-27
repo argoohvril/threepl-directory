@@ -52,7 +52,7 @@ export default function ProviderPage({
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
-      <header className="sticky top-0 z-50 border-b border-border" style={{ backgroundColor: "rgb(9, 35, 50)" }}>
+      <header className="sticky top-0 z-50 border-b border-border" style={{ backgroundColor: "#092332" }}>
         <div className="wrapper py-4 flex items-center gap-4">
           <Image src="/katana-logo.svg" alt="Katana" width={32} height={32} className="rounded-sm" />
           <Link
@@ -74,7 +74,7 @@ export default function ProviderPage({
             <div className="flex-1 min-w-0">
               <h1 className="headline-sm text-foreground">{provider.name}</h1>
               <div className="flex flex-wrap items-center gap-2 mt-2">
-                <span className="label-xs inline-block rounded-sm bg-blue-100 px-2 py-0.5 text-primary">
+                <span className="label-xs inline-block rounded-[6px] bg-border px-2.5 py-1 text-foreground">
                   {provider.category}
                 </span>
                 {provider.founded && (
@@ -118,14 +118,14 @@ export default function ProviderPage({
 
           {/* Quick facts — always shown */}
           <div className="grid gap-4 sm:grid-cols-2">
-            <div className="rounded-md border border-border bg-card p-6 shadow-sm">
+            <div className="rounded-[16px] border border-border bg-card p-6">
               <div className="flex items-center gap-2 mb-2">
                 <Tag size={16} className="text-primary" />
                 <h2 className="title-sm text-card-foreground">Best For</h2>
               </div>
               <p className="body-md text-card-foreground">{provider.bestFor}</p>
             </div>
-            <div className="rounded-md border border-border bg-card p-6 shadow-sm">
+            <div className="rounded-[16px] border border-border bg-card p-6">
               <div className="flex items-center gap-2 mb-2">
                 <Zap size={16} className="text-primary" />
                 <h2 className="title-sm text-card-foreground">Key Feature</h2>
@@ -136,7 +136,7 @@ export default function ProviderPage({
 
           {/* Pricing */}
           {provider.pricing && (
-            <div className="rounded-md border border-border bg-card shadow-sm overflow-hidden">
+            <div className="rounded-[16px] border border-border bg-card overflow-hidden">
               <div className="flex items-center gap-2 px-6 py-4 border-b border-border">
                 <DollarSign size={18} className="text-primary" />
                 <h2 className="title-md text-card-foreground">Pricing</h2>
@@ -160,7 +160,7 @@ export default function ProviderPage({
 
           {/* Services */}
           {provider.services && provider.services.length > 0 && (
-            <div className="rounded-md border border-border bg-card shadow-sm overflow-hidden">
+            <div className="rounded-[16px] border border-border bg-card overflow-hidden">
               <div className="flex items-center gap-2 px-6 py-4 border-b border-border">
                 <CheckCircle2 size={18} className="text-primary" />
                 <h2 className="title-md text-card-foreground">Services Offered</h2>
@@ -192,7 +192,7 @@ export default function ProviderPage({
                   <Link
                     key={p.id}
                     href={`/provider/${p.id}`}
-                    className="flex items-center gap-4 rounded-md border border-border bg-card p-4 shadow-sm transition-colors duration-150 hover:bg-hover"
+                    className="flex items-center gap-4 rounded-[16px] border border-border bg-card p-4 transition-all duration-150 hover:brightness-[0.9]"
                   >
                     <ProviderLogo website={p.website} name={p.name} size={32} />
                     <div className="min-w-0">
