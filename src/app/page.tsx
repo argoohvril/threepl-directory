@@ -50,7 +50,7 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Header */}
-      <header className="border-b border-border" style={{ backgroundColor: "rgb(9, 35, 50)" }}>
+      <header className="sticky top-0 z-50 border-b border-border" style={{ backgroundColor: "rgb(9, 35, 50)" }}>
         <div className="wrapper py-6">
           <div className="flex items-center gap-4">
             <Image
